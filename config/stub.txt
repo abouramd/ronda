@@ -1,0 +1,24 @@
+read playerId:int
+gameloop
+read myScore:int oppScore:int deckRemaining:int
+read handCount:int
+loop handCount read rank:int suit:word(5)
+read tableCount:int
+loop tableCount read tableRank:int tableSuit:word(5)
+read lastAction:string(32)
+write ANY
+
+STATEMENT
+Capture cards by rank and end the 6-deck match with more points than the opponent.
+
+INPUT
+playerId: 0 for the player who starts the first deck, 1 otherwise
+deckRemaining: cards left to deal from this deck
+handCount: cards in the player's hand
+rank: 1 to 7, 10, 11 or 12
+suit: DHAB, COPAS, SBADA or KHAL
+tableCount: cards face up on the table
+lastAction: NONE, or PLAY <rank> <suit> <eventFlag> with eventFlag one of NONE, CAPTURE, MISSA, BWAHED, BKHAMSA, BAACHRA
+
+OUTPUT
+PLAY <rank> <suit>, or ANY to play the lowest card in hand, which is the first one listed

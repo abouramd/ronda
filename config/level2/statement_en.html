@@ -1,0 +1,287 @@
+<div id="statement_back" class="statement_back" style="display:none"></div>
+<div class="statement-body">
+  <!-- GOAL -->
+  <div class="statement-section statement-goal">
+    <h1>
+      <span class="icon icon-goal">&nbsp;</span>
+      <span>The Goal</span>
+    </h1>
+    <div class="statement-goal-content">
+      Ronda is a Moroccan card game, here for two players. Players capture cards by matching ranks and score bonuses. A match is <const>6</const> decks, and the goal
+      is to end it with <strong>more points than the opponent</strong>.
+    </div>
+  </div>
+
+  <!-- RULES -->
+  <div class="statement-section statement-rules">
+    <h1>
+      <span class="icon icon-rules">&nbsp;</span>
+      <span>Rules</span>
+    </h1>
+    <div>
+      <div class="statement-rules-content">
+        <h3 style="font-size: 16px; font-weight: 700; padding-top: 10px; padding-bottom: 5px;">The deck</h3>
+        The game uses the <const>40</const>-card Spanish deck: four suits of ten ranks. The suits are named as they are often
+        called in Morocco, though the names vary by region: <const>DHAB</const> (coins), <const>COPAS</const> (cups), <const>SBADA</const>
+        (swords) and <const>KHAL</const> (clubs). The suits never matter in play. The <const>10</const> is the Sota, the <const>11</const> the
+        Caballo and the <const>12</const> the Rey. In order, the ranks are <const>1</const>, <const>2</const>, <const>3</const>, <const>4</const>, <const>5</const>, <const>6</const>, <const>7</const>, <const>10</const>, <const>11</const>, <const>12</const>. There is no <const>8</const> or <const>9</const>, so a <const>7</const> is
+        followed by a <const>10</const>. Nothing follows a <const>12</const>.
+        <br><br>
+        Each deck opens with <const>4</const> cards face up on the table. They always have different ranks and never form a
+        sequence of four. Each player then receives <const>3</const> cards. When both hands are empty, <const>3</const> more cards are dealt
+        to each player: a deck lasts <const>6</const> deals, or <const>36</const> turns. <strong>The table stays as it is from one deal to
+        the next</strong>: a new deal only refills the hands, and the cards left on the table remain in play.
+        <br><br>
+        A match is <const>6</const> decks. Each deck starts over with a new table and no cards won, but the scores carry over.
+        Player <const>0</const> starts decks <const>1</const>, <const>3</const> and <const>5</const>, and player <const>1</const> starts decks <const>2</const>, <const>4</const> and <const>6</const>.
+
+        <h3 style="font-size: 16px; font-weight: 700; padding-top: 20px; padding-bottom: 5px;">Playing a card</h3>
+        The player who starts the deck plays first, then the players alternate. On each turn, the player must play one
+        card from their hand; there is no passing.
+        <ul>
+          <li>If the table holds a card of the <strong>same rank</strong>, the player wins that card and the one played,
+            plus the next ranks in order for as long as they are on the table. With <const>6</const>, <const>7</const>, <const>10</const> and <const>12</const>
+            on the table, playing a <const>6</const> wins the <const>6</const>, <const>7</const> and <const>10</const>, but not the <const>12</const>.</li>
+          <li>Otherwise the card stays on the table, even if the next rank is there.</li>
+        </ul>
+
+        <h3 style="font-size: 16px; font-weight: 700; padding-top: 20px; padding-bottom: 5px;">Scoring</h3>
+        <div class="statement-new-league-rule">
+        <p>New in this league: Ronda, Tringa, Missa and the darba, and the event flags that report them.</p>
+        <table style="width: 100%; border-collapse: collapse;">
+          <tr>
+            <th style="text-align: left; padding: 6px;">Bonus</th>
+            <th style="text-align: left; padding: 6px;">When</th>
+            <th style="text-align: left; padding: 6px;">Points</th>
+          </tr>
+          <tr>
+            <td style="padding: 6px;"><strong>Ronda</strong></td>
+            <td style="padding: 6px;">The player is dealt two cards of the same rank.</td>
+            <td style="padding: 6px;"><const>1</const></td>
+          </tr>
+          <tr>
+            <td style="padding: 6px;"><strong>Tringa</strong></td>
+            <td style="padding: 6px;">The player is dealt three cards of the same rank.</td>
+            <td style="padding: 6px;"><const>5</const></td>
+          </tr>
+          <tr>
+            <td style="padding: 6px;"><strong>Missa</strong></td>
+            <td style="padding: 6px;">A capture empties the table.</td>
+            <td style="padding: 6px;"><const>1</const></td>
+          </tr>
+          <tr>
+            <td style="padding: 6px;"><strong>B'wahed</strong></td>
+            <td style="padding: 6px;">The player captures the card the opponent laid on the table the turn before, with a card of the same rank.</td>
+            <td style="padding: 6px;"><const>1</const></td>
+          </tr>
+          <tr>
+            <td style="padding: 6px;"><strong>B'khamsa</strong></td>
+            <td style="padding: 6px;">The player answers a b'wahed at once with the third card of that rank.</td>
+            <td style="padding: 6px;"><const>5</const></td>
+          </tr>
+          <tr>
+            <td style="padding: 6px;"><strong>B'achra</strong></td>
+            <td style="padding: 6px;">The player answers a b'khamsa at once with the fourth card of that rank.</td>
+            <td style="padding: 6px;"><const>10</const></td>
+          </tr>
+          <tr>
+            <td style="padding: 6px;"><strong>Cards</strong></td>
+            <td style="padding: 6px;">The player has won more than <const>20</const> cards at the end of a deck.</td>
+            <td style="padding: 6px;"><const>1</const> per card above <const>20</const></td>
+          </tr>
+        </table>
+        <br>
+        Ronda and Tringa are evaluated immediately after each new deal, and the resulting points are reflected in the
+        running scores. A player with the only combination scores its points. If both players have a combination, the
+        combinations are compared, and the winner, if any, receives the points for both combinations:
+        <ul>
+          <li>A Tringa beats a Ronda. The player with the Tringa scores <const>6</const> points, and the other player scores <const>0</const>.</li>
+          <li>Between two Rondas, the player with the higher rank scores <const>2</const> points, and the other player scores <const>0</const>.</li>
+          <li>Between two Tringas, the player with the higher rank scores <const>10</const> points, and the other player scores <const>0</const>.</li>
+          <li>Two Rondas of the same rank result in a tie, with both players scoring <const>1</const> point each.</li>
+        </ul>
+        Ranks compare in the order above: <const>12</const> is the highest and <const>1</const> the lowest.
+        <br><br>
+        Capturing the card the opponent has just laid is called a <strong>darba</strong> or b'wahed. B'wahed,
+        b'khamsa and b'achra come from the Darija numbers wahed, khamsa and achra (one, five and ten), the points each
+        strike scores. Each answer takes from the opponent <strong>every card they won with the strike it
+        answers</strong>, including the cards won in sequence, and adds them to the answering player's cards won.
+        The points already scored are kept.
+        <br><br>
+        For example, with no <const>5</const> on the table, the opponent lays the <const>4</const> of <const>KHAL</const>. You play the <const>4</const> of
+        <const>DHAB</const>: b'wahed, you win both <const>4</const>s and <const>1</const> point. The opponent answers at once with the <const>4</const> of
+        <const>COPAS</const>: b'khamsa, they take your two <const>4</const>s with theirs and score <const>5</const>. You answer with the <const>4</const> of
+        <const>SBADA</const>: b'achra, you win all four <const>4</const>s and score <const>10</const>, and you keep your first point.
+        <br><br>
+        </div>
+        Apart from the bonuses, a capture scores no point by itself: what counts is how many cards each player has won
+        when the deck ends.
+        When the last card of the deck has been played, the cards still on the table go to the player who made the last
+        capture of the deck, in whichever deal it happened, and count as cards won.
+      </div>
+    </div>
+  </div>
+
+  <!-- VICTORY AND DEFEAT -->
+  <div class="statement-victory-conditions">
+    <div class="icon victory"></div>
+    <div class="blk">
+      <div class="title">Victory Conditions</div>
+      <div class="text">
+        <ul style="padding-top:0; padding-bottom: 0;">
+          <li>The player has more points than the opponent after the last deck. Equal scores are a draw.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="statement-lose-conditions">
+    <div class="icon lose"></div>
+    <div class="blk">
+      <div class="title">Defeat Conditions</div>
+      <div class="text">
+        <ul style="padding-top:0; padding-bottom: 0;">
+          <li>The program does not answer in time.</li>
+          <li>The output is not a valid action.</li>
+          <li>The card played is not in the player's hand.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPERT RULES -->
+  <div class="statement-section statement-expertrules">
+    <h1>
+      <span class="icon icon-expertrules">&nbsp;</span>
+      <span>Details</span>
+    </h1>
+    <div class="statement-expert-rules-content">
+      <ul>
+        <li>A darba chain only runs inside one deal. The first card of a deal can capture the last card of the deal
+          before, but it scores no b'wahed, and it cannot answer a darba.</li>
+        <li>A plain capture cannot be answered. The same rank played right after it is simply laid on the table.</li>
+        <li>A darba that leaves the table empty is also a Missa. Both are scored, and the event flag is the darba's.</li>
+        <li>Emptying the table with the very last card of the deck is not a Missa, but a darba still counts. Receiving the
+          leftover cards is not a Missa either.</li>
+        <li>Ronda and Tringa are not part of the input. They show as a change in <var>myScore</var> or
+          <var>oppScore</var> at the start of a deal.</li>
+        <li>The game option <const>targetScore</const> applies to IDE matches only and is never used in arena matches,
+          which always play all <const>6</const> decks. In the IDE, it can end the match early: with <const>41</const>, the most common
+          target in Morocco, the match stops as soon as a player has <const>41</const> points. With <const>0</const>, the default, all
+          <const>6</const> decks are played.</li>
+        <li>Ronda is played in Morocco by two, three or four players, and the rules vary from one table to the next.
+          This version is for two players. In the traditional game only a third and a fourth player can answer a b'wahed; here the players answer each other. Ronda and Tringa are announced for you, so there is no forgetting or bluffing. Capturing is never forced: in many games a player who can capture
+          must do so.</li>
+        <li>The replay shows both hands face up. Set the viewer option <const>HANDS</const> to <const>HIDDEN</const> to see only your
+          own.</li>
+        <li>The referee's source code, without the league bosses, is available at
+          <a href="https://github.com/abouramd/moroccan-ronda" target="_blank">https://github.com/abouramd/moroccan-ronda</a>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROTOCOL -->
+  <div class="statement-section statement-protocol">
+    <h1>
+      <span class="icon icon-protocol">&nbsp;</span>
+      <span>Game Protocol</span>
+    </h1>
+
+    <div class="blk">
+      <div class="title">Initialization Input</div>
+      <div class="text">
+        <p><span class="statement-lineno">Line 1: </span><var>playerId</var>, <const>0</const> for the player who starts the
+          first deck, <const>1</const> otherwise.</p>
+      </div>
+    </div>
+
+    <div class="blk">
+      <div class="title">Input for One Game Turn</div>
+      <div class="text">
+        <p><span class="statement-lineno">Line 1: </span><const>3</const> space-separated integers <var>myScore</var>,
+          <var>oppScore</var> and <var>deckRemaining</var>: the player's score, the opponent's score and the number of
+          cards still to be dealt from this deck.</p>
+        <p><span class="statement-lineno">Next line: </span><var>handCount</var>, the number of cards in the player's
+          hand.</p>
+        <p><span class="statement-lineno">Next <var>handCount</var> lines: </span>an integer <var>rank</var> and a word
+          <var>suit</var>, separated by a space, representing one card in the player's hand.</p>
+        <p><span class="statement-lineno">Next line: </span><var>tableCount</var>, the number of cards on the table. It
+          can be <const>0</const>.</p>
+        <p><span class="statement-lineno">Next <var>tableCount</var> lines: </span>an integer <var>tableRank</var> and a
+          word <var>tableSuit</var>, separated by a space, representing one card on the table.</p>
+        <p><span class="statement-lineno">Last line: </span><var>lastAction</var>, the opponent's last play:
+          <const>NONE</const> on the first turn of a deck, otherwise <action>PLAY</action> <var>rank</var> <var>suit</var>
+          <var>eventFlag</var>, separated by spaces. <var>eventFlag</var> is one of:</p>
+        <ul>
+          <li><const>NONE</const>: the card stayed on the table.</li>
+          <li><const>CAPTURE</const>: the card captured, without a darba or a Missa.</li>
+          <li class="statement-new-league-rule"><const>MISSA</const>: the capture emptied the table.</li>
+          <li class="statement-new-league-rule"><const>BWAHED</const>, <const>BKHAMSA</const> or <const>BAACHRA</const>:
+            the capture was that darba.</li>
+        </ul>
+        Cards are sorted by rank, then by suit in the order <const>DHAB</const>, <const>COPAS</const>, <const>SBADA</const>, <const>KHAL</const>.
+      </div>
+    </div>
+
+    <div class="blk">
+      <div class="title">Output for One Game Turn</div>
+      <div class="text">
+        <span class="statement-lineno">A single line: </span><action>PLAY</action> <var>rank</var> <var>suit</var>,
+        separated by spaces, naming a card from the player's hand, or <action>ANY</action> to play the lowest card in
+        hand, which is the first one listed in the input. A message of up to <const>40</const> characters, shown in the viewer,
+        can follow a semicolon: <action>PLAY 7 DHAB; Ronda!</action>
+      </div>
+    </div>
+
+    <div class="blk">
+      <div class="title">Constraints</div>
+      <div class="text">
+        <var>rank</var> is <const>1</const>, <const>2</const>, <const>3</const>, <const>4</const>, <const>5</const>, <const>6</const>, <const>7</const>, <const>10</const>, <const>11</const> or <const>12</const><br>
+        <var>suit</var> is <const>DHAB</const>, <const>COPAS</const>, <const>SBADA</const> or <const>KHAL</const><br>
+        <const>1</const> &le; <var>handCount</var> &le; <const>3</const><br>
+        <const>0</const> &le; <var>tableCount</var> &le; <const>10</const><br>
+        <const>0</const> &le; <var>deckRemaining</var> &le; <const>30</const><br>
+        Response time for the first turn &le; <const>1000</const> ms<br>
+        Response time per turn &le; <const>50</const> ms
+      </div>
+    </div>
+  </div>
+
+  <!-- EXAMPLE -->
+  <div class="statement-section statement-examples">
+    <h1>
+      <span class="icon icon-example">&nbsp;</span>
+      <span>Example</span>
+    </h1>
+    <div class="statement-examples-text">
+      The second player's first turn. The opponent has just laid a <const>5</const>.
+      <div style="margin: 15px 0;">
+        <table style="width: 100%;">
+          <tr>
+            <th style="text-align: left; padding: 6px; width: 50%;">Input</th>
+            <th style="text-align: left; padding: 6px; width: 50%;">Output</th>
+          </tr>
+          <tr>
+            <td style="vertical-align: top; padding: 6px; font-family: monospace;">
+              1<br>
+              0 0 30<br>
+              3<br>
+              2 COPAS<br>
+              5 SBADA<br>
+              12 KHAL<br>
+              5<br>
+              1 DHAB<br>
+              3 KHAL<br>
+              5 DHAB<br>
+              6 COPAS<br>
+              7 SBADA<br>
+              PLAY 5 DHAB NONE
+            </td>
+            <td style="vertical-align: top; padding: 6px; font-family: monospace;">PLAY 5 SBADA; B'wahed!</td>
+          </tr>
+        </table>
+      </div>
+      The <const>5</const> of swords captures the <const>5</const> of coins, then the <const>6</const> and the <const>7</const>, for <const>4</const> cards
+      and <const>1</const> point for the b'wahed. The <const>1</const> and the <const>3</const> stay on the table, so this is not a Missa.
+    </div>
+  </div>
+</div>
