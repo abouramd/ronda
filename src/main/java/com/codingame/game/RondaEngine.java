@@ -21,7 +21,7 @@ import com.codingame.game.GameEvent.LeftoversTaken;
 import com.codingame.game.GameEvent.MajorityScored;
 
 /**
- * The rules of Moroccan Ronda, with no dependency on the CodinGame SDK.
+ * The rules of Ronda, with no dependency on the CodinGame SDK.
  * <p>
  * Call {@link #startTurn()}, then {@link #play(Card)} for {@link #currentPlayer()}, until {@link #isOver()}.
  */

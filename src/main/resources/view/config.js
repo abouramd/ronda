@@ -10,4 +10,4 @@ export const playerColors = [
   '#5b9bd5' // Majorelle, lightened to read on green
 ]
 
-export const gameName = 'MoroccanRonda'
+export const gameName = 'Ronda'

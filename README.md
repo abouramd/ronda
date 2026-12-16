@@ -1,4 +1,4 @@
-# Moroccan Ronda
+# Ronda
 
 Referee and viewer for **Ronda**, a Moroccan card game played with the 40-card Spanish deck, written for the
 [CodinGame SDK](https://github.com/CodinGame/codingame-game-engine) as a community multiplayer game.
